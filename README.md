@@ -3,7 +3,7 @@
 Unofficial PyTorch implementation of Faster Projected GAN introduced in the paper [Faster Projected GAN: Towards Faster
 Few-Shot Image Generation](https://arxiv.org/abs/2403.08778v1).
 
-Results on the AnimalFace-cat dataset (160 images, provided by FastGAN authors) after training for less than 237 kimg:
+Results on the AnimalFace-cat dataset (160 images, provided by FastGAN authors) after training for less than 237k images:
 
 <br>
 
